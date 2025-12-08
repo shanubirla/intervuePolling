@@ -1,10 +1,11 @@
 
 
----
-
 # 🗳️ Intervue Polling
 
 ### A Full-Stack Real-Time Polling Application Built with React, Node.js & MongoDB
+
+💻 **Live Demo:**
+👉 **[https://intervue-polling-tawny.vercel.app/](https://intervue-polling-tawny.vercel.app/)**
 
 <p align="center">
   <img src="https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge" />
@@ -97,7 +98,7 @@ MONGO_URI=your_mongodb_connection_string
 npm start
 ```
 
-Backend will run at:
+Backend runs at:
 👉 **[http://localhost:5000](http://localhost:5000)**
 
 ---
@@ -122,7 +123,7 @@ npm install
 npm run dev
 ```
 
-Frontend will run at:
+Frontend runs at:
 👉 **[http://localhost:5173](http://localhost:5173)**
 
 ---
@@ -131,25 +132,25 @@ Frontend will run at:
 
 ### **Polls API**
 
-| Method   | Endpoint              | Description        |
-| -------- | --------------------- | ------------------ |
-| **POST** | `/api/polls`          | Create a new poll  |
-| **GET**  | `/api/polls`          | Fetch all polls    |
-| **GET**  | `/api/polls/:id`      | Fetch a poll by ID |
-| **POST** | `/api/polls/:id/vote` | Submit a vote      |
+| Method   | Endpoint              | Description       |
+| -------- | --------------------- | ----------------- |
+| **POST** | `/api/polls`          | Create a new poll |
+| **GET**  | `/api/polls`          | Fetch all polls   |
+| **GET**  | `/api/polls/:id`      | Fetch poll by ID  |
+| **POST** | `/api/polls/:id/vote` | Submit a vote     |
 
 ---
 
 ## 📦 Scripts
 
-### **Backend**
+### Backend
 
 ```bash
 npm start
 npm run dev
 ```
 
-### **Frontend**
+### Frontend
 
 ```bash
 npm run dev
